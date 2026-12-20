@@ -51,7 +51,3 @@ $ ```i2cdetect -y 1```</br>
 #### Шпаргалка:</br>
 ![](https://github.com/user-attachments/assets/7cc4a471-98ca-4d1c-bc8e-34c4818cf3e8)
 
-#
-
-### Связь со мной:
-#### [Telegram](https://t.me/mr_lukov)
